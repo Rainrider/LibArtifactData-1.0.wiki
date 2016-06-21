@@ -78,7 +78,7 @@ The following messages can be registered through CallbackHandler-1.0:
   1. `artifactID` (number)  
   2. `numRanksPurchased` (number)  
   3. `artifacts[artifactID].traits` (table)
-- - `"ARTIFACT_XP_UPDATED"`  
+- `"ARTIFACT_XP_UPDATED"`  
   1. `artifactID` (number)  
   2. `unspentPower` (number)  
   3. `power` (number)  
