@@ -87,3 +87,5 @@ The following messages can be registered through CallbackHandler-1.0:
   5. `powerForNextRank` (number)  
   6. `numRanksPurchased` (number)  
   7. `numRanksPurchasable` (number)  
+- `"ARTIFACT_DATA_MISSING"`  
+  1. `numArtifactsMissing` (number) - how many artifacts are not yet found. Open your bank!  
