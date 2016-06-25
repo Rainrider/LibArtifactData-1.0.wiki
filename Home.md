@@ -30,9 +30,10 @@ artifacts = {
             {
                 type = string, -- use _G["RELIC_SLOT_TYPE_"..type:upper()] to get a localized string
                 isLocked = boolean, -- true if the slot is locked and relics cannot be placed in it
-                name = string, -- name of the currently placed relic if the slot if unlocked (nil otherwise)
-                icon = number, -- icon of the currently placed relic if the slot if unlocked (nil otherwise)
-                itemID = number, -- itemID of the currently placed relic if the slot if unlocked (nil otherwise)
+                name = string|nil, -- name of the currently placed relic if the slot is unlocked
+                icon = number|nil, -- icon of the currently placed relic if the slot is unlocked
+                itemID = number|nil, -- itemID of the currently placed relic if the slot is unlocked
+                link = string|nil, -- item link of the currently placed relic if the slot is unlocked
             },
         },
     },
