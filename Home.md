@@ -3,6 +3,8 @@
 The data is laid out as follows:
 ```lua
 artifacts = {
+    knowledgeLevel = number,
+    knowledgeMultiplier = number,
     [artifactID] = { -- itemID of the artifact
         name = string,
         icon = number,
@@ -88,4 +90,5 @@ The following messages can be registered through CallbackHandler-1.0:
   6. `numRanksPurchased` (number)  
   7. `numRanksPurchasable` (number)  
 - `"ARTIFACT_DATA_MISSING"`  
-  1. `numArtifactsMissing` (number) - how many artifacts are not yet found. Open your bank!  
+  1. `type` (string) - the type of missing data. Currently either "artifact", meaning some artifact(s) was/were not scanned at all, or "knowledge", meaning the stored knowledgeMultiplier does not correspond to the knowledgeLevel.  
+  2. `numArtifactsMissing` or `knowledgeLevel` (number) - The return depends on the type. For type "artifact" - how many artifacts are not yet found (open your bank!). For type "knowledge" - the new knowledge level. The multiplier can be only acquired if an artifact is viewed or the addon keeps a table of level-multiplier pairs (those relationships are likely to change through the course of the expansion though as this is intended as a catch-up mechanic).  
