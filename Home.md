@@ -83,7 +83,7 @@ The following messages can be registered through CallbackHandler-1.0:
 - `"ARTIFACT_KNOWLEDGE_CHANGED"`  
   1. `knowledgeLevel` (number)  
   2. `knowledgeMultiplier` (number)  
-- `"ARTIFACT_RELIC_CHANGED"` - fired after a the item in a relic slot changed  
+- `"ARTIFACT_RELIC_CHANGED"` - fired after the item in a relic slot changed or the slot has been unlocked  
   1. `slotIndex` (number) - index of the changed relic slot (between 1 and 3)  
   2. `relicData` (table) - as in artifacts[artifactID].relics[slotIndex]
 - `"ARTIFACT_TRAITS_UPDATED"`  
