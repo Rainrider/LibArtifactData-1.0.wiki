@@ -74,6 +74,9 @@ artifacts = {
 The following messages can be registered through CallbackHandler-1.0:
 - `"ARTIFACT_ADDED"` - fired after a new artifact has been added
   1. `artifactID` (number) - itemID of the added artifact  
+- `"ARTIFACT_EQUIPPED_CHANGED"` - fired after a new weapons was equipped  
+  1. `oldArtifactID|nil` (number) - itemID of the previously equipped artifact or nil if either no artifact was equipped or LAD just got the data  
+  2. `newArtifactID|nil` (number) - itemID of the newly equipped artifact or nil if it is not an artifact  
 - `"ARTIFACT_KNOWLEDGE_CHANGED"`  
   1. `knowledgeLevel` (number)  
   2. `knowledgeMultiplier` (number)  
