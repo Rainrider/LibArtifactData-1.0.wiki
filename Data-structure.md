@@ -1,5 +1,3 @@
-## Data structure
-
 The data is laid out as follows:
 ```lua
 artifacts = {
