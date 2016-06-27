@@ -1,6 +1,4 @@
-## Messages
-
-The following messages can be registered through CallbackHandler-1.0:
+The following messages can be registered through CallbackHandler-1.0:  
 - `"ARTIFACT_ADDED"` - fired after a new artifact has been added
   1. `artifactID` (number) - itemID of the added artifact  
 - `"ARTIFACT_DATA_MISSING"`  
