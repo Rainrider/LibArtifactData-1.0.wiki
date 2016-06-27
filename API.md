@@ -1,4 +1,3 @@
-## API
 - `:GetAllArtifactsInfo()` - returns a complete copy of table from above.  
   1. `artifacts` (table)  
 - `:GetArtifactInfo(artifactID)` - returns the data available for the requested artifact. If artifactID is omitted, the data for the currently equipped artifact is returned.  
