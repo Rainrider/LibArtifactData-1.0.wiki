@@ -1,0 +1,26 @@
+## API
+- `:GetAllArtifactsInfo()` - returns a complete copy of table from above.  
+  1. `artifacts` (table)  
+- `:GetArtifactInfo(artifactID)` - returns the data available for the requested artifact. If artifactID is omitted, the data for the currently equipped artifact is returned.  
+  1. `artifactID` (number)  
+  2. `artifacts[artifactID]` (table)  
+- `:GetNumObtainedArtifacts()` - returns the amount of found artifacts. Can be compared to `C_ArtifactUI.GetNumObtainedArtifacts()` to verify that data for all obtained artifacts is collected.  
+  1. `numObtained` (number)  
+- `:GetArtifactTraits(artifactID)` - returns the known traits for the requested artifact. If artifactID is omitted, the traits for the currently equipped artifact are returned.  
+  1. `artifactID` (number)  
+  2. `artifacts[artifactID].traits` (table)  
+- `:GetArtifactRelics(artifactID)` - returns the relics for the requested artifact. If artifactID is omitted, the relics for the currently equipped artifact are returned.  
+  1. `artifactID` (number)  
+  2. `data` (table)  
+- `:GetArtifactPower(artifactID)` - returns power data for the requested artifact. If artifactID is omitted, the values for the currently equipped artifact are returned.  
+  1. `artifactID` (number)  
+  2. `unspentPower` (number)  
+  3. `power` (number)  
+  4. `maxPower` (number)  
+  5. `powerForNextRank` (number)  
+  6. `numRanksPurchased` (number)  
+  7. `numRanksPurchasable` (number)  
+- `:GetArtifactKnowledge()` - return the artifact knowledge level and multiplier. Those are shared among all artifacts.  
+  1. `knowledgeLevel` (number)  
+  2. `knowledgeMultiplier` (number)  
+- `:ForceUpdate()` - forces a complete scan of all obtained artifacts.
