@@ -12,8 +12,14 @@ LibArtifactData-1.0 tries to leverage this behavior by keeping the data for all 
 
 Data about artifacts placed in the bank is not available until the player opens the bank. LibArtifactData-1.0 can detect such a case and inform addons that some of the data is missing.
 
+Currently LibArtifactData-1.0 does not collect appearance data.
+
+## Feedback
+
+If you have problems using the library, run into any issues or have a feature request, please use the [issue tracker](https://github.com/Rainrider/LibArtifactData-1.0/issues).
+
 #### Further reading:  
-  1. [How to use](How-to-use)  
-  2. [API](API)  
-  3. [Messages](Messages)  
-  4. [Data structure](Data-structure)  
+  1. [How to use](https://github.com/Rainrider/LibArtifactData-1.0/wiki/How-to-use)  
+  2. [API](https://github.com/Rainrider/LibArtifactData-1.0/wiki/API)  
+  3. [Messages](https://github.com/Rainrider/LibArtifactData-1.0/wiki/Messages)  
+  4. [Data structure](https://github.com/Rainrider/LibArtifactData-1.0/wiki/Data-structure)  
