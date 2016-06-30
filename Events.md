@@ -1,4 +1,4 @@
-The following messages can be registered through CallbackHandler-1.0:  
+The following events can be registered through CallbackHandler-1.0:  
 - `"ARTIFACT_ADDED"` - fired after a new artifact has been added
   1. `artifactID` (number) - itemID of the added artifact  
 - `"ARTIFACT_ACTIVE_CHANGED"` - fired after the active artifact was replaced  
@@ -20,7 +20,7 @@ The following messages can be registered through CallbackHandler-1.0:
 - `"ARTIFACT_TRAITS_CHANGED"` - fired either after an artifact respec, or a relic has changed or the player has purchased new traits  
   1. `artifactID` (number) - itemID of the artifact that the event was fired for  
   3. `traitsData` (table) - as in artifacts[artifactID].traits
-- `"ARTIFACT_XP_UPDATED"`  
+- `"ARTIFACT_XP_CHANGED"` - fired after the player gained or spent artifact power  
   1. `artifactID` (number)  
   2. `unspentPower` (number)  
   3. `power` (number)  
