@@ -27,9 +27,9 @@ Make sure you add LibArtifactData-1.0 to the `##OptionalDeps` field in your addo
   ## OptionalDeps: LibArtifactData-1.0
 
   #@no-lib-strip@
-  libs\LibStub.lua
-  libs\CallbackHandler-1.0.lua
-  libs\LibArtifactData-1.0
+  libs\LibStub\LibStub.lua
+  libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+  libs\LibArtifactData-1.0\LibArtifactData-1.0.lua
   #@end-no-lib-strip@
   ```
 
