@@ -52,4 +52,4 @@ end
 LAD.RegisterCallback(addon, "ARTIFACT_ADDED")
 ```
 
-Please read the [API](API), [Messages](Messages) and [Data structure](Data-structure) documentation for further details.
+Please read the [API](API), [Events](Events) and [Data structure](Data-structure) documentation for further details.
