@@ -1,4 +1,6 @@
 - `:ForceUpdate()` - forces a complete scan of all obtained artifacts.  
+- `:GetAcquiredArtifactPower(artifactID)` - return the total amount of artifact power acquired for the given artifact itemID, or for all artifacts if artifactID is omitted.  
+  1. `amountPowerAcquired` (number)  
 - `:GetActiveArtifactID()` - return the itemID or the currently active artifact. The active artifact is always the equipped one but not vise versa.  
   1. `artifactID` (number|nil)  
 - `:GetAllArtifactsInfo()` - returns a complete copy of table from above.  
