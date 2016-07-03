@@ -33,7 +33,7 @@
 | `:GetArtifactPower(artifactID)` | |
 | --- | --- |
 | Returns power data for the requested artifact. If artifactID is omitted, the values for the currently equipped artifact are returned. |
-|  1. `artifactID` (*number*) | the passed `artifactID` or the itemID of the equipped artifact |
+|  1. `artifactID` (*number* or *nil*) | the passed `artifactID` or the itemID of the equipped artifact |
 |  2. `unspentPower` (*number*) | amount of unspent power |
 |  3. `power` (*number*) | amount of gained power for the current rank |
 |  4. `maxPower` (*number*) | max power value of current rank |
@@ -44,13 +44,13 @@
 | `:GetArtifactRelics(artifactID)` | |
 | --- | --- |
 | Returns the relics for the requested artifact. If `artifactID` is omitted, the relics for the currently equipped artifact are returned. |
-| 1. `artifactID` (*number*) | the passed `artifactID` or the itemID of the equipped artifact |
+| 1. `artifactID` (*number* or *nil*) | the passed `artifactID` or the itemID of the equipped artifact |
 | 2. `data` (*table*) | as in `artifacts[artifactID].relics` (see [Data structure](./Data-structure)) |
 
 | `:GetArtifactTraits(artifactID)` | |
 | --- | --- |
 | Returns the known traits for the requested artifact. If `artifactID` is omitted, the traits for the currently equipped artifact are returned. |
-| 1. `artifactID` (*number*) | the passed `artifactID` or the itemID of the equipped artifact |
+| 1. `artifactID` (*number* or *nil*) | the passed `artifactID` or the itemID of the equipped artifact |
 | 2. `data` (*table*) | as in `artifacts[artifactID].traits` (see [Data structure](./Data-structure)) |
 
 | `:GetNumObtainedArtifacts()` |
