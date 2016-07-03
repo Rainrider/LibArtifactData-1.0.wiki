@@ -1,4 +1,4 @@
-#####`:ForceUpdate`
+#####`:ForceUpdate()`
 Forces a complete scan of all obtained artifacts.
 
 ---
