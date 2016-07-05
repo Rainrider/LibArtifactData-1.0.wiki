@@ -7,8 +7,8 @@ fired after a new artifact has been added
 ---
 ##### `"ARTIFACT_ACTIVE_CHANGED"`
 fired after the active artifact was replaced
-  1. `oldActiveID` (*number* or *nil*) - itemID of the previously active artifact
-  2. `newActiveID` (*number* or *nil*) - itemID of the currently active artifact
+  1. `newActiveID` (*number* or *nil*) - itemID of the currently active artifact
+  2. `oldActiveID` (*number* or *nil*) - itemID of the previously active artifact
 
 ---
 ##### `"ARTIFACT_DATA_MISSING"`
@@ -18,13 +18,24 @@ fired after the active artifact was replaced
 ---
 ##### `"ARTIFACT_EQUIPPED_CHANGED"`
 Fired after a new weapon has been equipped
-  1. `oldArtifactID` (*number* or *nil*) - itemID of the previously equipped artifact or nil if either no artifact was equipped or LAD just got the data
-  2. `newArtifactID` (*number* or *nil*) - itemID of the newly equipped artifact or nil if it is not an artifact
+  1. `newArtifactID` (*number* or *nil*) - itemID of the newly equipped artifact or nil if it is not an artifact
+  2. `oldArtifactID` (*number* or *nil*) - itemID of the previously equipped artifact or nil if either no artifact was equipped or LAD just got the data
 
 ---
 ##### `"ARTIFACT_KNOWLEDGE_CHANGED"`
   1. `knowledgeLevel` (*number*)
   2. `knowledgeMultiplier` (*number*)
+
+---
+#####`"ARTIFACT_POWER_CHANGED"`
+fired after the player gained or spent artifact power
+  1. `artifactID` (*number*)
+  2. `unspentPower` (*number*)
+  3. `power` (*number*)
+  4. `maxPower` (*number*)
+  5. `powerForNextRank` (*number*)
+  6. `numRanksPurchased` (*number*)
+  7. `numRanksPurchasable` (*number*)
 
 ---
 ##### `"ARTIFACT_RELIC_CHANGED"`
@@ -38,14 +49,3 @@ fired after the item in a relic slot changed or the slot has been unlocked
 fired either after an artifact respec, or a relic has changed or the player has purchased new traits
   1. `artifactID` (*number*) - itemID of the artifact that the event was fired for
   2. `traitsData` (*table*) - as in *artifacts[artifactID].traits* (see [Data structure](./Data-structure))
-
----
-#####`"ARTIFACT_POWER_CHANGED"`
-fired after the player gained or spent artifact power
-  1. `artifactID` (*number*)
-  2. `unspentPower` (*number*)
-  3. `power` (*number*)
-  4. `maxPower` (*number*)
-  5. `powerForNextRank` (*number*)
-  6. `numRanksPurchased` (*number*)
-  7. `numRanksPurchasable` (*number*)
