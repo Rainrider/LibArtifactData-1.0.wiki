@@ -9,16 +9,16 @@ Make sure you add LibArtifactData-1.0 to the `##OptionalDeps` field in your addo
 ### Embedded
 
 #### Using the WoWAce repository system:
-1. Add the following under externals in your .pkgmeta file:
+1. Add the following under externals in your `.pkgmeta` file:
   ```
   libs/LibStub:
-    url: svn://svn.wowace.com/wow/libstub/mainline/trunk
+    url: https://repos.wowace.com/wow/libstub/trunk
     tag: latest
   libs/CallbackHandler-1.0:
-    url: svn://svn.wowace.com/wow/callbackhandler/mainline/trunk/CallbackHandler-1.0
+    url: https://repos.wowace.com/wow/callbackhandler/trunk/CallbackHandler-1.0
     tag: latest
   libs/LibArtifactData-1.0:
-    url: git://git.wowace.com/wow/libartifactdata-1-0/mainline.git
+    url: https://github.com/Rainrider/LibArtifactData-1.0.git
     tag: latest
   ```
 
@@ -32,6 +32,7 @@ Make sure you add LibArtifactData-1.0 to the `##OptionalDeps` field in your addo
   libs\LibArtifactData-1.0\LibArtifactData-1.0.lua
   #@end-no-lib-strip@
   ```
+  The `#@no-lib-strip@` and `@end-no-lib-strip@` tags are not required if you do not use disembedded packaging for your addon. For more details see the [.pkgmeta documentation](https://www.curseforge.com/knowledge-base/world-of-warcraft/527-preparing-the-packagemeta-file#w-nolib-creation)
 
 #### Otherwise:  
 1. get a copy of LibStub.lua, CallbackHandler.lua and LibArtifactsData-1.0.lua and place them in your addons folder.  
