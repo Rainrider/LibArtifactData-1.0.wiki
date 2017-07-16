@@ -27,7 +27,7 @@ Fired after a new weapon has been equipped
   2. `knowledgeMultiplier` (*number*)
 
 ---
-#####`"ARTIFACT_POWER_CHANGED"`
+##### `"ARTIFACT_POWER_CHANGED"`
 fired after the player gained or spent artifact power
   1. `artifactID` (*number*)
   2. `unspentPower` (*number*)
