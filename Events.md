@@ -45,7 +45,7 @@ fired after the item in a relic slot changed or the slot has been unlocked
   2. `relicData` (*table*) - as in *artifacts[artifactID].relics[slotIndex]* (see [Data structure](./Data-structure))
 
 ---
-#####`"ARTIFACT_TRAITS_CHANGED"`
+##### `"ARTIFACT_TRAITS_CHANGED"`
 fired either after an artifact respec, or a relic has changed or the player has purchased new traits
   1. `artifactID` (*number*) - itemID of the artifact that the event was fired for
   2. `traitsData` (*table*) - as in *artifacts[artifactID].traits* (see [Data structure](./Data-structure))
