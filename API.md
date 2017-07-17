@@ -25,7 +25,7 @@ _Returns:_
 
 ---
 ##### `:GetArtifactInfo(artifactID)`
-Returns the data available for the requested artifact. If `artifactID` is omitted, the data for the currently equipped artifact is returned.
+Returns the available artifact data.
   1. `artifactID` (*number* or *nil*) - the artifactID to look up or the equipped artifactID if omitted
 
 _Returns:_
