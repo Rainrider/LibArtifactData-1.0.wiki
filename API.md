@@ -102,6 +102,6 @@ _Returns (the list of variables for the generic for loop):_
   6. the amount of currently learned ranks (*number*)
   7. the maximum amount of ranks (*number*)
   8. the amount of bonus ranks (*number*)
-  9. whether it is a gold trait (*boolean*)
+  9. whether it is a golden trait (*boolean*)
   10. whether it is the first trait in the default artifact ui (*boolean*)
   11. whether it is the last trait in the default artifact ui (*boolean*)
