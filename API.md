@@ -87,3 +87,21 @@ Returns the amount of found artifacts. Can be compared to `C_ArtifactUI.GetNumOb
 
 _Returns:_
   1. `numObtained` (*number*)
+
+---
+##### `:IterateTraits(artifactID)`
+Returns an iterator suitable for _generic for_ loops
+  1. `artifactID` (*number* or *nil*) - the artifactID to look up or the equipped artifactID if omitted
+
+_Returns (the list of variables for the generic for loop):_
+  1. the position of the trait data in the artifact traits table (*number*)
+  2. the trait id (*number*)
+  3. the id of the trait spell (*number*)
+  4. the trait name (*string*)
+  5. the trait icon (*number*)
+  6. the amount of currently learned ranks (*number*)
+  7. the maximum amount of ranks (*number*)
+  8. the amount of bonus ranks (*number*)
+  9. whether it is a gold trait (*boolean*)
+  10. whether it is the first trait in the default artifact ui (*boolean*)
+  11. whether it is the last trait in the default artifact ui (*boolean*)
