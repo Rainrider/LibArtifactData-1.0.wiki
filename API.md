@@ -55,6 +55,14 @@ _Returns:_
   7. `numRanksPurchasable` (*number*) - amount of purchasable ranks with the current amount of unspent power
 
 ---
+##### `:GetArtifactPowerFromItem(item)`
+Return the artifact power the item grants when used.
+  1. `item` (*string* or *number*) - either the item link or the item ID
+
+_Returns:_
+  1. If an item link was passed, the base artifact power from the item times the multiplier for the artifact level at which the item has been acquired (if retrievable from the link). If an item ID was passed, the base artifact power from the item. Returned values might deviate slightly from the actual artifact power gained upon using the item.
+
+---
 ##### `:GetArtifactRelics(artifactID)`
 Returns the relics for the requested artifact. If `artifactID` is omitted, the relics for the currently equipped artifact are returned.
   1. `artifactID` (*number* or *nil*) - the artifactID to look up or the equipped artifactID if omitted
