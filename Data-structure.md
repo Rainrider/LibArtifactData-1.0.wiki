@@ -1,8 +1,6 @@
 The data is laid out as follows:
 ```lua
 artifacts = {
-    knowledgeLevel = number,
-    knowledgeMultiplier = number,
     [artifactID] = { -- itemID of the artifact
         name = string,
         icon = number,
@@ -12,6 +10,7 @@ artifacts = {
         power = number, -- amount of power gained for the next rank (the bar value of the artifact xp bar)
         maxPower = number, -- amount of total power until the next rank
         powerForNextRank = number, -- amount of power needed for the next rank (=maxPower - power)
+        isDisabled = boolean, -- whether the artifact is disabled
         traits = { -- a table containing the known traits
             {
                 traitID = number,
@@ -24,6 +23,8 @@ artifacts = {
                 isGold = boolean, -- true for traits that have the elite border in the stock ui
                 isStart = boolean, -- true for the first learnable trait
                 isFinal = boolean, -- true for the last purchasable trait
+                maxRanksFromTier = number,
+                tier = number,
             },
         },
         relics = { -- a table containing the artifact relics slots
@@ -34,6 +35,7 @@ artifacts = {
                 icon = number|nil, -- icon of the currently placed relic if the slot is unlocked
                 itemID = number|nil, -- itemID of the currently placed relic if the slot is unlocked
                 link = string|nil, -- item link of the currently placed relic if the slot is unlocked
+                itemLevelIncrease = number, -- the amount of item levels provided by the relic
             },
         },
     },
